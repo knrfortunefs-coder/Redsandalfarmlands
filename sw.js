@@ -2,7 +2,7 @@
 // "Add to Home Screen" / Install prompt to become eligible.
 // Caches the page shell so the site also opens instantly on repeat visits.
 
-const CACHE_NAME = 'rsfl-cache-v1';
+const CACHE_NAME = 'rsfl-cache-v2';
 const CORE_ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
