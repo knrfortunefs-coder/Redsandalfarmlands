@@ -149,7 +149,9 @@
   "sameAs": [
     "https://www.facebook.com/Redsandalfarmlandscompany/",
     "https://www.instagram.com/redsandalfarmlandscompany",
-    "https://www.youtube.com/@redsandalfarmscompany"
+    "https://www.youtube.com/@redsandalfarmscompany",
+    "https://x.com/redsandalfarm5",
+    "https://whatsapp.com/channel/0029VbCm6zNEwEk1C9ySFh3k"
   ]
 }
 </script>
@@ -692,6 +694,12 @@
   body.site-te .t-name{font-family:'Baloo Tamma 2',serif;}
   .t-loc{font-size:12.5px; color:var(--ink-soft);}
 
+  /* ---------- youtube video ---------- */
+  .video-frame{max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .video-frame iframe{width:100%;height:100%;border:0;display:block;}
+  .video-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px;}
+  .video-actions .btn svg{width:20px;height:20px;fill:currentColor;flex-shrink:0;}
+
   /* ---------- gallery ---------- */
   .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
   .gallery-tile{
@@ -815,6 +823,9 @@
   .social-instagram{background:linear-gradient(135deg,#feda75,#d62976,#962fbf,#4f5bd5);}
   .social-facebook{background:#1877f2;}
   .social-youtube{background:#ff0000;}
+  .social-x{background:#000;border:1px solid rgba(255,255,255,.3);}
+  .social-whatsapp{background:#25D366;}
+  .footer-social a.social-whatsapp svg{width:22px;height:22px;}
   .footer-bottom{
     border-top:1px solid rgba(255,255,255,.12); padding-top:22px; display:flex;
     justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#B79E89;
@@ -1421,6 +1432,25 @@
   <div class="lightbox-count" id="lightbox-count"></div>
 </div>
 
+<!-- ============ YOUTUBE LATEST VIDEOS ============ -->
+<section id="videos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker"><span class="lang-en">Our YouTube Channel</span><span class="lang-te">మా YouTube ఛానల్</span></span>
+      <h2><span class="lang-en">Watch Our Latest Videos</span><span class="lang-te">మా తాజా వీడియోలు చూడండి</span></h2>
+      <p><span class="lang-en">See our ventures, plantation growth and customer site visits. The newest video always plays first.</span>
+      <span class="lang-te">మా వెంచర్లు, ప్లాంటేషన్ పెరుగుదల, కస్టమర్ సైట్ విజిట్‌ల వీడియోలను చూడండి. ఎల్లప్పుడూ తాజా వీడియో ముందుగా ప్లే అవుతుంది.</span></p>
+    </div>
+    <div class="video-frame reveal">
+      <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUx9wbzOBUVwFRyjB1B-S_4Q" title="Red Sandal Farm Lands Company - latest YouTube videos" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="video-actions reveal">
+      <a class="btn btn-primary" href="https://www.youtube.com/@redsandalfarmscompany?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.5v-7l6.2 3.5-6.2 3.5z"/></svg><span class="lang-en">Subscribe on YouTube</span><span class="lang-te">YouTube లో సబ్‌స్క్రైబ్ చేయండి</span></a>
+      <a class="btn btn-outline" href="https://www.youtube.com/@redsandalfarmscompany/videos" target="_blank" rel="noopener"><span class="lang-en">View All Videos</span><span class="lang-te">అన్ని వీడియోలు చూడండి</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ TESTIMONIALS ============ -->
 <section id="testimonials" class="section-alt">
   <div class="container">
@@ -1523,6 +1553,8 @@
               <a class="social-youtube" href="https://www.youtube.com/@redsandalfarmscompany" target="_blank" rel="noopener" aria-label="YouTube">
                 <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
               </a>
+<a class="social-x" href="https://x.com/redsandalfarm5" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+<a class="social-whatsapp" href="https://whatsapp.com/channel/0029VbCm6zNEwEk1C9ySFh3k" target="_blank" rel="noopener" aria-label="WhatsApp Channel" title="WhatsApp Channel"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16.004 3C9.376 3 4 8.373 4 15c0 2.31.653 4.47 1.786 6.307L4 29l7.86-1.752A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.75c-1.94 0-3.75-.55-5.29-1.5l-.38-.226-4.664 1.04 1.02-4.55-.246-.394A9.7 9.7 0 0 1 5.25 15c0-5.93 4.822-10.75 10.754-10.75S26.75 9.07 26.75 15 21.936 24.75 16.004 24.75z"/><path fill="#fff" d="M21.62 17.47c-.303-.152-1.79-.883-2.068-.984-.278-.102-.48-.152-.682.152-.202.303-.784.984-.96 1.187-.177.202-.354.227-.657.076-.303-.152-1.278-.47-2.434-1.502-.9-.803-1.508-1.795-1.685-2.098-.177-.303-.019-.467.133-.618.137-.136.303-.354.454-.53.152-.177.202-.303.303-.505.101-.202.05-.38-.025-.531-.076-.152-.682-1.645-.934-2.253-.246-.591-.497-.512-.682-.522l-.581-.01c-.202 0-.53.076-.808.38-.278.303-1.06 1.036-1.06 2.527s1.086 2.933 1.237 3.135c.152.202 2.137 3.263 5.176 4.575.723.312 1.287.498 1.727.638.726.23 1.386.198 1.908.12.582-.087 1.79-.732 2.042-1.44.253-.708.253-1.314.177-1.44-.076-.127-.278-.202-.581-.354z"/></svg></a>
             </div>
           </div>
         </div>
@@ -1633,6 +1665,8 @@
           <a class="social-youtube" href="https://www.youtube.com/@redsandalfarmscompany" target="_blank" rel="noopener" aria-label="YouTube">
             <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
           </a>
+<a class="social-x" href="https://x.com/redsandalfarm5" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+<a class="social-whatsapp" href="https://whatsapp.com/channel/0029VbCm6zNEwEk1C9ySFh3k" target="_blank" rel="noopener" aria-label="WhatsApp Channel" title="WhatsApp Channel"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16.004 3C9.376 3 4 8.373 4 15c0 2.31.653 4.47 1.786 6.307L4 29l7.86-1.752A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.75c-1.94 0-3.75-.55-5.29-1.5l-.38-.226-4.664 1.04 1.02-4.55-.246-.394A9.7 9.7 0 0 1 5.25 15c0-5.93 4.822-10.75 10.754-10.75S26.75 9.07 26.75 15 21.936 24.75 16.004 24.75z"/><path fill="#fff" d="M21.62 17.47c-.303-.152-1.79-.883-2.068-.984-.278-.102-.48-.152-.682.152-.202.303-.784.984-.96 1.187-.177.202-.354.227-.657.076-.303-.152-1.278-.47-2.434-1.502-.9-.803-1.508-1.795-1.685-2.098-.177-.303-.019-.467.133-.618.137-.136.303-.354.454-.53.152-.177.202-.303.303-.505.101-.202.05-.38-.025-.531-.076-.152-.682-1.645-.934-2.253-.246-.591-.497-.512-.682-.522l-.581-.01c-.202 0-.53.076-.808.38-.278.303-1.06 1.036-1.06 2.527s1.086 2.933 1.237 3.135c.152.202 2.137 3.263 5.176 4.575.723.312 1.287.498 1.727.638.726.23 1.386.198 1.908.12.582-.087 1.79-.732 2.042-1.44.253-.708.253-1.314.177-1.44-.076-.127-.278-.202-.581-.354z"/></svg></a>
         </div>
       </div>
       <div>
@@ -1642,6 +1676,7 @@
           <li><a href="#why"><span class="lang-en">Why Us</span><span class="lang-te">ప్రత్యేకతలు</span></a></li>
           <li><a href="#projects"><span class="lang-en">Projects</span><span class="lang-te">ప్రాజెక్టులు</span></a></li>
           <li><a href="#gallery"><span class="lang-en">Gallery</span><span class="lang-te">గ్యాలరీ</span></a></li>
+          <li><a href="#videos"><span class="lang-en">Videos</span><span class="lang-te">వీడియోలు</span></a></li>
           <li><a href="#about"><span class="lang-en">About Us</span><span class="lang-te">మా గురించి</span></a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
