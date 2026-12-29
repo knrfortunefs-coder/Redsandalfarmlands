@@ -694,6 +694,18 @@
   body.site-te .t-name{font-family:'Baloo Tammudu 2',serif;}
   .t-loc{font-size:12.5px; color:var(--ink-soft);}
 
+  /* ---------- articles ---------- */
+  .art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .art-card{display:flex;flex-direction:column;background:var(--paper-card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;color:var(--ink);transition:transform .3s ease, box-shadow .3s ease;}
+  .art-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .art-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#e6d9c3;}
+  .art-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .art-body h3{font-size:18px;line-height:1.3;}
+  .art-body p{font-size:14px;color:var(--ink-soft);}
+  .art-more{margin-top:auto;padding-top:6px;font-weight:700;font-size:14px;color:var(--maroon);}
+  @media (max-width:1000px){ .art-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:640px){ .art-grid{grid-template-columns:1fr;} }
+
   /* ---------- youtube video ---------- */
   .video-frame{max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:var(--shadow);}
   .video-frame iframe{width:100%;height:100%;border:0;display:block;}
@@ -1471,6 +1483,47 @@
   </div>
 </section>
 
+<!-- ============ ARTICLES ============ -->
+<section id="articles">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker"><span class="lang-en">Articles</span><span class="lang-te">వ్యాసాలు</span></span>
+      <h2><span class="lang-en">Helpful Guides for Farmland Buyers</span><span class="lang-te">ఫామ్ ల్యాండ్ కొనేవారికి ఉపయోగపడే వ్యాసాలు</span></h2>
+      <p><span class="lang-en">Plain-language guides on red sandalwood, land documents and site visits.</span>
+      <span class="lang-te">ఎర్రచందనం, భూమి డాక్యుమెంట్లు, సైట్ విజిట్ గురించి సులభమైన భాషలో గైడ్లు.</span></p>
+    </div>
+    <div class="art-grid reveal">
+      <a class="art-card" href="article-red-sandalwood-erra-chandanam.html">
+        <img src="Images/Gallery/27.webp" alt="Red sandalwood tree heartwood close-up" loading="lazy" width="640" height="360" style="object-position:center 35%">
+        <div class="art-body">
+          <h3><span class="lang-en">What Is Red Sandalwood (Erra Chandanam)?</span><span class="lang-te">ఎర్రచందనం అంటే ఏమిటి?</span></h3>
+          <p><span class="lang-en">Where it grows, what the deep red wood is used for, how long it takes to mature and what to ask before you invest.</span><span class="lang-te">ఎక్కడ పెరుగుతుంది, ఎరుపు కలప ఉపయోగాలు, పరిపక్వతకు ఎంత సమయం, పెట్టుబడికి ముందు ఏం అడగాలి.</span></p>
+          <span class="art-more"><span class="lang-en">Read more &rarr;</span><span class="lang-te">మరింత చదవండి &rarr;</span></span>
+        </div>
+      </a>
+      <a class="art-card" href="article-documents-before-buying-farmland.html">
+        <img src="Images/Gallery/31.webp" alt="Young red sandalwood plantation" loading="lazy" width="640" height="360" style="object-position:center 50%">
+        <div class="art-body">
+          <h3><span class="lang-en">Documents to Check Before Buying Farmland</span><span class="lang-te">వ్యవసాయ భూమి కొనే ముందు చూడాల్సిన డాక్యుమెంట్లు</span></h3>
+          <p><span class="lang-en">Pattadar Passbook, Adangal, EC, link documents and the maintenance agreement — a simple checklist.</span><span class="lang-te">పట్టాదారు పాస్‌బుక్, అడంగల్, EC, లింక్ డాక్యుమెంట్లు, మెయింటెనెన్స్ అగ్రిమెంట్ — సులభమైన చెక్‌లిస్ట్.</span></p>
+          <span class="art-more"><span class="lang-en">Read more &rarr;</span><span class="lang-te">మరింత చదవండి &rarr;</span></span>
+        </div>
+      </a>
+      <a class="art-card" href="article-site-visit-checklist.html">
+        <img src="Images/Gallery/20.webp" alt="Row of red sandalwood trees with a farm path" loading="lazy" width="640" height="360" style="object-position:center 55%">
+        <div class="art-body">
+          <h3><span class="lang-en">Farm Land Site Visit Checklist</span><span class="lang-te">ఫామ్ ల్యాండ్ సైట్ విజిట్ చెక్‌లిస్ట్</span></h3>
+          <p><span class="lang-en">What to look at on the land, what to ask the team and the warning signs to watch for.</span><span class="lang-te">భూమిపై ఏం చూడాలి, టీమ్‌ను ఏం అడగాలి, ఏ హెచ్చరిక సంకేతాలను గమనించాలి.</span></p>
+          <span class="art-more"><span class="lang-en">Read more &rarr;</span><span class="lang-te">మరింత చదవండి &rarr;</span></span>
+        </div>
+      </a>
+    </div>
+    <div style="text-align:center;margin-top:28px;">
+      <a class="btn btn-outline" href="articles.html"><span class="lang-en">View All Articles</span><span class="lang-te">అన్ని వ్యాసాలు చూడండి</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
 <section id="faq">
   <div class="container">
@@ -1705,6 +1758,7 @@
           <li><a href="#projects"><span class="lang-en">Projects</span><span class="lang-te">ప్రాజెక్టులు</span></a></li>
           <li><a href="#gallery"><span class="lang-en">Gallery</span><span class="lang-te">గ్యాలరీ</span></a></li>
           <li><a href="#videos"><span class="lang-en">Videos</span><span class="lang-te">వీడియోలు</span></a></li>
+          <li><a href="articles.html"><span class="lang-en">Articles</span><span class="lang-te">వ్యాసాలు</span></a></li>
           <li><a href="#about"><span class="lang-en">About Us</span><span class="lang-te">మా గురించి</span></a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -1749,36 +1803,13 @@
   </a>
 </div>
 
+<script src="analytics.js"></script>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
-/* ---------- analytics: switches on by itself when you paste an ID below (empty = off, nothing is loaded) ---------- */
-const SITE_CONFIG = {
-  gaId: '',          /* Google Analytics 4 ID, e.g. 'G-XXXXXXXXXX' */
-  metaPixelId: ''    /* Meta (Facebook / Instagram ads) Pixel ID, e.g. '1234567890123456' */
-};
-if (SITE_CONFIG.gaId) {
-  const g = document.createElement('script'); g.async = true;
-  g.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(SITE_CONFIG.gaId);
-  document.head.appendChild(g);
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function(){ dataLayer.push(arguments); };
-  gtag('js', new Date()); gtag('config', SITE_CONFIG.gaId);
-}
-if (SITE_CONFIG.metaPixelId) {
-  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', SITE_CONFIG.metaPixelId); fbq('track', 'PageView');
-}
-function track(name, params){ try{ if(window.gtag) gtag('event', name, params || {}); if(window.fbq) fbq('trackCustom', name, params || {}); }catch(e){} }
-function trackLead(form){ try{ if(window.gtag) gtag('event', 'generate_lead', {form_name: form}); if(window.fbq) fbq('track', 'Lead', {content_name: form}); }catch(e){} }
-document.addEventListener('click', e => {
-  const a = e.target.closest && e.target.closest('a'); if(!a) return;
-  const h = a.getAttribute('href') || '';
-  if(h.startsWith('tel:')) track('call_click');
-  else if(h.includes('whatsapp.com/channel')) track('whatsapp_channel_click');
-  else if(h.includes('wa.me')) track('whatsapp_click');
-  else if(h.includes('youtube.com')) track('youtube_click');
-});
+/* analytics settings live in analytics.js (one place for every page); harmless fallbacks if that file is missing */
+window.track = window.track || function(){};
+window.trackLead = window.trackLead || function(){};
 
 /* ---------- PWA: register service worker so "Add to Home Screen / Install" is enabled ---------- */
 if ('serviceWorker' in navigator) {
